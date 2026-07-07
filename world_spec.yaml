@@ -1,0 +1,20 @@
+version: "1.0.0"
+system_type: "Production-Grade Zettelkasten"
+constraints:
+  max_note_length_words: 400
+  enforce_atomicity: true
+  required_frontmatter_fields:
+    - id
+    - title
+    - created_at
+    - discipline
+    - source_material
+    - tags
+    - parent_concept
+    - safety_clearance
+    - evaluation_metric
+
+formatting:
+  header_style: "YAML front-matter"
+  link_style: "Wikilinks [[Note Name]]"
+  media_embeds: "Standard Markdown images ![[image.png]]"

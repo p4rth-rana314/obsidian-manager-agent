@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "022eec758db11746",
+    "type": "split",
+    "children": [
+      {
+        "id": "1c7db8b543e28a2c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7bc76657032a3939",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2b565020d4d57754",
+    "type": "split",
+    "children": [
+      {
+        "id": "f8c4ef1cff0f8634",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5be049a28ccf405c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0d897caaf907c092",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:recommendation_systems",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a430ae8ca029905d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d7b77e9563854d65",
+    "type": "split",
+    "children": [
+      {
+        "id": "d6e3e10d5d05c3ae",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6a198d96e7376679",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Web Clickstream Analysis for User Behavior Prediction.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Web Clickstream Analysis for User Behavior Prediction"
+            }
+          },
+          {
+            "id": "b4f28e5faa22a208",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Web Clickstream Analysis for User Behavior Prediction.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Web Clickstream Analysis for User Behavior Prediction"
+            }
+          },
+          {
+            "id": "fc9f8854b558b075",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c2327ed6b62d8f6f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "24ef87bef1d05772",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Web Clickstream Analysis for User Behavior Prediction.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Web Clickstream Analysis for User Behavior Prediction"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "7bc76657032a3939",
+  "lastOpenFiles": [
+    "DGIM Algorithm for Counting Ones in a Stream with Example.md",
+    "Flajolet-Martin Algorithm for Estimating Distinct Elements.md",
+    "Bloom Filter with Example and Applications.md",
+    "Counting Distinct Website Visitors Using DGIM.md",
+    "Step 3 Example Query Using DGIM.md",
+    "Step 1 Convert Transactions into a Stream.md",
+    "Why DGIM is Needed Motivation.md",
+    "DGIM Algorithm for Counting 1s in Stream.md",
+    "No More Than Two Buckets of Same Size in DGIM.md",
+    "Bucket Size Constraints in DGIM Algorithm.md",
+    "attachments",
+    "attachments/test0_img_15_2.png",
+    "attachments/test0_img_14_2.png",
+    "attachments/test0_img_13_2.png",
+    "attachments/test0_img_12_3.png",
+    "attachments/test0_img_11_2.png",
+    "attachments/test0_img_10_2.png",
+    "attachments/test0_img_9_2.png",
+    "attachments/test0_img_8_2.png",
+    "attachments/test0_img_5_3.png",
+    "attachments/test0_img_5_2.png",
+    "DGIM Step 4 Answering the Query.md",
+    "DGIM Step 3 Example Query Definition.md",
+    "DGIM Step 1  2 Stream Conversion and Bucket Formation.md",
+    "Motivation for DGIM Why its Needed.md",
+    "Application Amazon Online Transactions Product X.md",
+    "Advantages and Drawbacks of DGIM.md",
+    "Impact of New Bits on Buckets.md",
+    "DGIM Bucket Formation Specific Example.md",
+    "DGIM Bucket Formation Conceptual Example.md",
+    "Constraint on Bucket Size Length.md",
+    "Key Types of Propensity Models.md",
+    "Module 3 Key Topics.md",
+    "Introduction to Propensity Modeling.md",
+    "Input Data Characteristics in Stream Processing.md",
+    "Historical Data Storage in DSMS.md",
+    "Flajolet-Martin vs Naive Count-Distinct Comparison.md"
+  ]
+}

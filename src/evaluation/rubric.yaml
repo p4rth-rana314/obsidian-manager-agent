@@ -1,0 +1,11 @@
+version: "1.0.0"
+metrics:
+  atomicity:
+    weight: 0.4
+    criteria: "Does the note focus strictly on ONE single core technical concept? Score 0 if it bundles multiple unrelated ideas."
+  link_density:
+    weight: 0.3
+    criteria: "Are there clear, intentional Obsidian [[Wikilinks]] establishing Parent or Related connections? Score 0 if links are missing."
+  specification_adherence:
+    weight: 0.3
+    criteria: "Does the note contain all required front-matter fields (id, title, discipline, tags, safety_clearance)?"
